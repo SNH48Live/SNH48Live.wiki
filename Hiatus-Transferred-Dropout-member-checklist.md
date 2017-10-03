@@ -1,0 +1,1 @@
+- Update `MEMBER_AFFILIATIONS` in <https://github.com/SNH48Live/snh48live.org/blob/master/filter/static/ui.jsx>.
