@@ -3,7 +3,7 @@
 - Download promo video, delogo, and upload:
 
     ```sh
-    ffmpeg -i 'SNH48 TEAM NII原创新公演《以爱之名》宣传片.mp4' -vf delogo=x=1569:y=67:w=296:h=84 -c:v libx264 -crf 20 -preset slower -y -c:a copy -movflags faststart 'SNH48 Team NⅡ《以爱之名》公演宣传片.mp4'
+    ffmpeg -i 'SNH48 TEAM NII原创新公演《以爱之名》宣传片.mp4' -vf delogo=x=1569:y=55:w=296:h=130 -c:v libx264 -crf 20 -preset slower -y -c:a copy -movflags faststart 'SNH48 Team NⅡ《以爱之名》公演宣传片.mp4'
     ```
 
   Model on https://youtu.be/ieD8V-Q8nmo.
