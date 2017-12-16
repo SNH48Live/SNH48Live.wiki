@@ -1,4 +1,5 @@
 - Create new playlist, e.g., "Team SⅡ — 第48区";
+- Add the playlist to the "公演场次" section of the channel homepage;
 - `fetch-playlists`;
 - Download promo video, delogo, and upload:
 
